@@ -1,0 +1,30 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Read",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash .claude/hooks/env-protection.sh"
+          }
+        ]
+      }
+    ]
+  },
+  "permissions": {
+    "allow": [
+      "Bash(bun install*)",
+      "Bash(bun run dev*)",
+      "Bash(bun run build*)",
+      "Bash(bun run lint*)",
+      "Bash(bun run format*)",
+      "Bash(bun run type-check*)",
+      "Bash(bun run preview*)",
+      "Bash(bun add*)",
+      "Bash(bun remove*)",
+      "Bash(bunx vite*)",
+      "Bash(bunx vue-tsc*)"
+    ]
+  }
+}
